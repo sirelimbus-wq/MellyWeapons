@@ -1,0 +1,11 @@
+name: CoolWeapons
+version: '1.0'
+main: coolweapons.CoolWeapons
+api-version: '1.21'
+commands:
+  weapons:
+    usage: /weapons <bow|sword|eye|cards|all>
+    permission: coolweapons.give
+permissions:
+  coolweapons.give:
+    default: op
